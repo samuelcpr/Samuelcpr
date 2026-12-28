@@ -8,6 +8,11 @@
 <a href="mailto:samuelcpr464@gmail.com"><img src="assets/links/email.svg" alt="E-mail" height="42"></a>
 </p>
 
+<p>
+<a href="https://github.com/samuelcpr/Samuelcpr/raw/main/curriculo/curriculo-samuel-carlos-pereira-pt.pdf"><img src="assets/links/curriculo.svg" alt="Baixar currículo em português" height="42"></a>
+<a href="https://github.com/samuelcpr/Samuelcpr/raw/main/curriculo/resume-samuel-carlos-pereira-en.pdf"><img src="assets/links/resume.svg" alt="Download resume in English" height="42"></a>
+</p>
+
 Desenvolvo sites, lojas virtuais e sistemas para empresas no Brasil e nos Estados Unidos. Sou cofundador e Tech Lead da [Evolution Light Digital](https://evolutionlight.com.br/), onde cuido da tecnologia e oriento a equipe de desenvolvimento.
 
 Sou formado em Análise e Desenvolvimento de Sistemas, gosto especialmente de JavaScript e React, e trabalho com Scrum: entregas curtas, que o cliente acompanha e aprova.
@@ -88,12 +93,28 @@ O código dos projetos de clientes é privado. Veja mais trabalhos em [evolution
 
 ## Trajetória
 
-- **Evolution Light Digital** (atual): cofundador e Tech Lead
+- **Evolution Light Digital** (desde março de 2024): cofundador e Tech Lead
 - **Globalweb Corp** (desde maio de 2024): suporte técnico ao usuário, helpdesk
 - **PRTE Tecnologia e Soluções** (dezembro de 2021 a fevereiro de 2024): desenvolvedor web, com React e PostgreSQL
 - **Estácio** (2020 a 2022): Análise e Desenvolvimento de Sistemas
 
-Também fiz as formações de React e Node.js da Rocketseat e, em 2022, ministrei um minicurso de programação na Universidade Estadual de Goiás (UEG).
+Em 2022, também ministrei um minicurso de programação na Universidade Estadual de Goiás (UEG).
+
+## Certificações
+
+São 245 horas de formação certificada em programação. Clique para validar.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://app.rocketseat.com.br/certificates/7b48b538-ef31-4b39-ae5e-547ab84b85dc"><img src="assets/certificados/react.png" alt="Certificado de React da Rocketseat" width="100%"></a><br><br><strong>React, Rocketseat (100 h)</strong><br>Hooks, Context API, Next.js, React Query e testes.</td>
+<td width="50%" valign="top"><a href="https://app.rocketseat.com.br/certificates/fd53b35e-5e18-4744-a778-27d25cde8203"><img src="assets/certificados/nodejs.png" alt="Certificado de Node.js da Rocketseat" width="100%"></a><br><br><strong>Node.js, Rocketseat (100 h)</strong><br>API REST, SOLID, DDD, Docker e CI/CD.</td>
+</tr>
+</table>
+
+- [Fundamentar, Rocketseat (28 h)](https://app.rocketseat.com.br/certificates/0d353fae-8784-4a16-b3ef-3e8da23047aa): HTML, CSS, JavaScript, SQL e Git
+- [Especializar, Rocketseat (11 h)](https://app.rocketseat.com.br/certificates/1035b56e-2f80-4852-b9d2-0939664d7a52): TypeScript, JavaScript assíncrono e SQL avançado
+- [Conectar, Rocketseat (3 h)](https://app.rocketseat.com.br/certificates/428062ad-0323-40c0-b3f4-6f335bef4ee3): introdução à programação
+- [Ruby, DIO (3 h)](https://hermes.digitalinnovation.one/certificates/15D2CA54.pdf): orientação a objetos
 
 ## Vamos conversar
 
