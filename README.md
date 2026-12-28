@@ -1,51 +1,109 @@
+<p><img src="assets/capa.png" alt="Samuel Carlos Pereira, desenvolvedor full stack e cofundador da Evolution Light Digital, em Porangatu-GO" width="100%"></p>
 
+<p>
+<a href="https://evolutionlight.com.br/"><img src="assets/links/site.svg" alt="Site da Evolution Light Digital" height="42"></a>
+<a href="https://www.linkedin.com/in/samuelcarloscpr/"><img src="assets/links/linkedin.svg" alt="LinkedIn" height="42"></a>
+<a href="https://wa.me/5562996124175"><img src="assets/links/whatsapp.svg" alt="WhatsApp" height="42"></a>
+<a href="https://www.instagram.com/evollutionlight/"><img src="assets/links/instagram.svg" alt="Instagram" height="42"></a>
+<a href="mailto:samuelcpr464@gmail.com"><img src="assets/links/email.svg" alt="E-mail" height="42"></a>
+</p>
 
+Desenvolvo sites, lojas virtuais e sistemas para empresas no Brasil e nos Estados Unidos. Sou cofundador e Tech Lead da [Evolution Light Digital](https://evolutionlight.com.br/), onde cuido da tecnologia e oriento a equipe de desenvolvimento.
 
+Sou formado em Análise e Desenvolvimento de Sistemas, gosto especialmente de JavaScript e React, e trabalho com Scrum: entregas curtas, que o cliente acompanha e aprova.
 
-## 🌐Socials
- [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/samuelcarloscpr/) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/samuelc31583376) 
+## Projetos no ar
 
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://multiferragista.com.br/"><img src="assets/projetos/multi.png" alt="Tela do site Multi Ferragista" width="100%"></a><br><br><strong><a href="https://multiferragista.com.br/">Multi Ferragista</a></strong><br>Loja de ferragens em Goiás, com catálogo completo e pedido pelo WhatsApp.</td>
+<td width="50%" valign="top"><a href="https://placegourmetmassas.com.br/"><img src="assets/projetos/place.png" alt="Tela do site Place Gourmet Massas" width="100%"></a><br><br><strong><a href="https://placegourmetmassas.com.br/">Place Gourmet Massas</a></strong><br>Cardápio digital com carrinho, pedido pelo WhatsApp e painel de produtos.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://silkpeachwax.com/"><img src="assets/projetos/silk.png" alt="Tela do site Silk Peach" width="100%"></a><br><br><strong><a href="https://silkpeachwax.com/">Silk Peach</a></strong><br>Site em inglês com agendamento online, para um salão em Kennesaw, na Geórgia (EUA).</td>
+<td width="50%" valign="top"><a href="https://facliber-learn-path.base44.app/"><img src="assets/projetos/facliber.png" alt="Tela do site FACLIBER" width="100%"></a><br><br><strong><a href="https://facliber-learn-path.base44.app/">FACLIBER</a></strong><br>Plataforma de cursos livres com certificado digital validado por QR Code.</td>
+</tr>
+</table>
 
-<!-- <a href="https://app.daily.dev/vitordelfino">
-    <img src="https://github.com/vitordelfino/vitordelfino/blob/master/devcard.svg" width="400" alt="Vitor Silva Delfino's Dev Card"/>
-  </a>
- -->
+O código dos projetos de clientes é privado. Veja mais trabalhos em [evolutionlight.com.br](https://evolutionlight.com.br/#projetos).
 
-# 💻Tech Stack
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)  
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white)  
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) 
-![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=flat&logo=heroku&logoColor=white) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
-![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=flat&logo=eslint&logoColor=white)
-![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=flat&logo=ant-design&logoColor=white)
-![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=flat&logo=chakraui&logoColor=white) 
-![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=flat&logo=styled-components&logoColor=white) 
-![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=flat&logo=npm&logoColor=white) 
-![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=flat&logo=yarn&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) 
-![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=flat&logo=swagger&logoColor=white) 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
-![Insomnia](https://img.shields.io/badge/Insomnia-black?style=flat&logo=insomnia&logoColor=5849BE) 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) 
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white)  
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=flat&logo=jira&logoColor=white) 
-![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=flat&logo=confluence&logoColor=white) 
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white)
+## Tecnologias
 
-# 📊GitHub Stats :
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=samuelcpr&theme=blueberry&hide_border=true&include_all_commits=false&count_private=true)
+**Front-end**
 
-![Linguagens mais utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=samuelcpr&theme=blueberry&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+<p>
+<img src="assets/tech/javascript.svg" alt="JavaScript" height="34">
+<img src="assets/tech/typescript.svg" alt="TypeScript" height="34">
+<img src="assets/tech/react.svg" alt="React" height="34">
+<img src="assets/tech/html5.svg" alt="HTML" height="34">
+<img src="assets/tech/css3.svg" alt="CSS" height="34">
+<img src="assets/tech/bootstrap.svg" alt="Bootstrap" height="34">
+<img src="assets/tech/styledcomponents.svg" alt="styled-components" height="34">
+<img src="assets/tech/chakraui.svg" alt="Chakra UI" height="34">
+<img src="assets/tech/antdesign.svg" alt="Ant Design" height="34">
+</p>
 
-## 🏆 Troféus do GitHub
-![](https://github-profile-trophy.vercel.app/?username=samuelcpr&theme=blueberry&no-frame=true&no-bg=false&margin-w=4)
+**Back-end**
 
+<p>
+<img src="assets/tech/nodedotjs.svg" alt="Node.js" height="34">
+<img src="assets/tech/express.svg" alt="Express" height="34">
+<img src="assets/tech/php.svg" alt="PHP" height="34">
+<img src="assets/tech/laravel.svg" alt="Laravel" height="34">
+<img src="assets/tech/python.svg" alt="Python" height="34">
+<img src="assets/tech/django.svg" alt="Django" height="34">
+<img src="assets/tech/openjdk.svg" alt="Java" height="34">
+<img src="assets/tech/ruby.svg" alt="Ruby" height="34">
+</p>
 
+**Bancos de dados**
 
+<p>
+<img src="assets/tech/postgresql.svg" alt="PostgreSQL" height="34">
+<img src="assets/tech/mysql.svg" alt="MySQL" height="34">
+<img src="assets/tech/mongodb.svg" alt="MongoDB" height="34">
+<img src="assets/tech/firebase.svg" alt="Firebase" height="34">
+</p>
 
+**Nuvem e servidores**
 
+<p>
+<img src="assets/tech/amazonaws.svg" alt="AWS" height="34">
+<img src="assets/tech/docker.svg" alt="Docker" height="34">
+<img src="assets/tech/kubernetes.svg" alt="Kubernetes" height="34">
+<img src="assets/tech/linux.svg" alt="Linux" height="34">
+<img src="assets/tech/nginx.svg" alt="Nginx" height="34">
+<img src="assets/tech/git.svg" alt="Git" height="34">
+</p>
 
+**Projeto e documentação**
+
+<p>
+<img src="assets/tech/jira.svg" alt="Jira" height="34">
+<img src="assets/tech/confluence.svg" alt="Confluence" height="34">
+<img src="assets/tech/notion.svg" alt="Notion" height="34">
+<img src="assets/tech/postman.svg" alt="Postman" height="34">
+<img src="assets/tech/swagger.svg" alt="Swagger" height="34">
+</p>
+
+## Trajetória
+
+- **Evolution Light Digital** (atual): cofundador e Tech Lead
+- **Globalweb Corp** (desde maio de 2024): suporte técnico ao usuário, helpdesk
+- **PRTE Tecnologia e Soluções** (dezembro de 2021 a fevereiro de 2024): desenvolvedor web, com React e PostgreSQL
+- **Estácio** (2020 a 2022): Análise e Desenvolvimento de Sistemas
+
+Também fiz as formações de React e Node.js da Rocketseat e, em 2022, ministrei um minicurso de programação na Universidade Estadual de Goiás (UEG).
+
+## Vamos conversar
+
+Tem um projeto em mente? [Chame no WhatsApp](https://wa.me/5562996124175) ou [fale comigo no LinkedIn](https://www.linkedin.com/in/samuelcarloscpr/).
+
+<details>
+<summary>English</summary>
+
+<br>
+
+I'm Samuel, a full stack developer from Brazil and co-founder of [Evolution Light Digital](https://evolutionlight.com.br/). I build websites, online stores and custom systems for companies in Brazil and the United States. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/samuelcarloscpr/).
+
+</details>
